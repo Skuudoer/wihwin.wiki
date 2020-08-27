@@ -29,7 +29,7 @@ The information to be completed to submit a Pull Request is:
 > * Add tests.
 > * Address review comments in terms of additional commits (and don't amend/squash existing ones unless the PR is trivial).
 
-It’s important the information be clear and detailed to guarantee the understood. If you need additional help you can see “Github Markdown Syntax”.
+It’s important the information be clear and detailed to guarantee the understood. If you need additional help you can see [Github Markdown Syntax](https://docs.github.com/en/github/writing-on-github).
 
 
 ### _Issues_
@@ -54,4 +54,4 @@ The information you have to send us is:
 * Environment
 * Version of Skuudo
 
-It’s important the information be clear and detailed to guarantee the understood. If you need additional help you can see “[Github Markdown Syntax](https://docs.github.com/en/github/writing-on-github)”.
+It’s important the information be clear and detailed to guarantee the understood. If you need additional help you can see [Github Markdown Syntax](https://docs.github.com/en/github/writing-on-github).
