@@ -1,1 +1,1 @@
-Welcome to the wihwin wiki!
+**Welcome to the Skuudo wiki!**
