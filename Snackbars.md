@@ -8,3 +8,9 @@ Usage of snackbar (on screen notification) is centralised via vuex state. In ord
         text: String (notificatio text)
         button: false (optional: show close button)
     })
+
+then call `toggleSnackbar`
+
+    dispatch("Config/toggleSnackbar")
+
+The snackbar will close automatically after delay time expires. To close the snackbar manually, enable close button in `setSnackbar` 
