@@ -1,7 +1,7 @@
   Basic CRUD, usually these methods are not called directly but rather used as a part of 
   vuex actions
 
-   ##CRUD:   
+   ## CRUD:   
 
    * Create a new document
    * @param {*} _
