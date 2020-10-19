@@ -1,5 +1,5 @@
 Custom components list:
-- ww-avatar 
+- ww-avatar  
   Allows add and edit avatars in the application.  
   There are 3 types of avatars:  
     - Image
