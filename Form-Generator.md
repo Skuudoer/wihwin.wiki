@@ -15,10 +15,10 @@ The application forms are built dynamically from a schema. The schema is an arra
 The results are bind to an object   
 
 Usage:   
-    ww-form-generator(  
+    `ww-form-generator(  
       :width="component widht"  
       :schema="schema array"  
       v-model="formData"  
-    )  
+    )  `
 
 `formData` has an attribute `valid` (Boolean). If any validation rules passed via `schema.options` are failed the attribute will be `false`, otherwise it will return `true`   
