@@ -9,7 +9,7 @@ Custom components list:
   The component contains color selection for text and background. 
 
 - ww-bars. 
-    Toolbars and button bars that can be used within Views
+    Toolbars and button bars that can be used within Views. 
 
 - ww-editable-label. 
         A static label text that can be change by clicking on the text
