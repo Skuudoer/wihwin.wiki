@@ -4,9 +4,9 @@ Skuudo is a cross-platform application for ethical hacking. Please note that the
 
 Installation:
 
-`git clone wihwin`
-`cd wihwin`
-`yarn install`
-`yarn serve`
+`git clone wihwin
+ cd wihwin
+ yarn install
+ yarn serve`
 
 Access via browser http://localhost:8080
