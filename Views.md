@@ -1,5 +1,5 @@
 ### Dashboard View
 
-[[images/dashboard_view.png]]
+[[/images/dashboard_view.png]]
 
 
