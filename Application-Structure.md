@@ -1,0 +1,22 @@
+The application structure:
+- views (contains components linked to vue routes)
+  - Dashboard (the primary application view)
+    - Projects
+    - Widgets
+  - Calendar (events, tasks and projects in calendar view)
+  - Kanban (kanban boards management)
+  - Automation (Visual flow editor and playbook management)
+  - TODO: Library (knowledge management)
+  - TODO: Challenges (hacking challenges and training modules)
+  - TODO: Console (command line console)
+- store (vuex store)
+- services (api wrapper for dexie storage)
+- schemas (normalizr schemas: experimental)
+- router (vue routes for Views and application navigation)
+- plugins (vue plugins)
+- Models (experimental: database models)
+- mixins (application mixins)
+  - contentDims (content dimensions)
+- directives (application directives)
+- components (application components)
+- assets (static assets, e.g. images)
