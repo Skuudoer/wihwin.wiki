@@ -1,5 +1,5 @@
 ### Dashboard View
 
-[[/images/dashboard_view.png]]
+![Dashboard view without widgets](../blob/master/images/dashboard_view.png?raw=true)
 
 
