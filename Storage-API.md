@@ -8,14 +8,14 @@ Storage API:
    * @param {Object} [data = {}]
    * @returns {Promise} document
 
-  function create(data = {})
+  _function create(data = {})_
 
    * Read a document with `id` from the database 
    * @param {*} _
    * @param {String} [data = oid]
    * @returns Promise
 
-  function read(id)
+  _function read(id)_
 
    *  Update the document
    * @param {*} _
