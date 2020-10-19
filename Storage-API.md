@@ -1,7 +1,7 @@
-Storage API:
-
   Basic CRUD, usually these methods are not called directly but rather used as a part of 
   vuex actions
+
+   ##CRUD:   
 
    * Create a new document
    * @param {*} _
@@ -22,14 +22,14 @@ Storage API:
    * @param {Object} [data = {oid: required, ...}]
    * @returns {Promise} document
 
-  function update(data)
+  _function update(data)_
   
    * Delete the document with `id`
    * @param {*} _
    * @param {String} [data = oid]
    * @returns {Promise} document
 
-  funciton delete(id)
+ _funciton delete(id)_
 
    * Update the document by key path. Assume a document has the following structure 
    * { id: 1, logo: { icon: { name: 'mdi-security', color: 'green', options: [ {test: 1} {test: 2} ]} } }
@@ -38,30 +38,30 @@ Storage API:
    * @param {*} data
    * @returns {Promise} document
 
-  function updateByKeyPath(id, data)
+  _function updateByKeyPath(id, data)_
 
-  Collection operations
+  ## Collection operations
 
   * Get list of all documents 
   * @returns {Promise} array of documents
   
-  function list(offset, limit, index, filter) 
+  _function list(offset, limit, index, filter)_ 
 
    * Get list of all documents sorted by `index`
    * 
    * @param {*} index
    * @returns {Promise} array of documents
 
-  function listByIndex(index)
+  _function listByIndex(index)_
 
    * Get pagination metadata
    * @param {number} [page=1]
    * @param {number} [pageSize=100]
    * @returns {Promise} object 
 
-  pagination(page = 1, pageSize = 100) 
+  _pagination(page = 1, pageSize = 100)_ 
 
    * Get total number of documents
    * @returns Number
   
-  count() 
+  _count()_ 
